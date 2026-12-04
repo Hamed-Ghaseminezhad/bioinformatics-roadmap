@@ -1,0 +1,13 @@
+name: bio01
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.11
+  - biopython
+  - pandas
+  - matplotlib
+  - jupyterlab
+  - ipykernel
+  - mafft
+  - iqtree
