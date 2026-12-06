@@ -1,0 +1,11 @@
+target            0 MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK
+                  0 |||||..||.||..||||||.||||||||||||||||||||.|.||||||...|.|||.|
+query             0 MVHLTDAEKAAVSGLWGKVNADEVGGEALGRLLVVYPWTQRYFDSFGDLSSASAIMGNAK
+
+target           60 VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG
+                 60 ||||||||..||.|||.|||.||||||.|||||||||||||||||||||..|.||.||.|
+query            60 VKAHGKKVITAFNDGLNHLDSLKGTFASLSELHCDKLHVDPENFRLLGNMIVIVLGHHLG
+
+target          120 KEFTPPVQAAYQKVVAGVANALAHKYH 147
+                120 |.|||..|||.||||||||.||||||| 147
+query           120 KDFTPAAQAAFQKVVAGVAAALAHKYH 147
